@@ -1,7 +1,7 @@
-# CC_Notes0.1 — FitTracker App Schema
+# CC_Notes1.1 — FitTracker App Schema
 
-Goes with: `CC_Schema0.1.png`
-Builds on: `1.1.png` and the "1.1 Notes" in `Claude.md`
+Goes with: `CC_Schema1.1.png`
+Builds on: `CC_Schema1.0.png` and the "1.0 Notes" in `Claude.md`
 
 ## Big idea
 1. **Screens only save what the user actually does.** EAT saves food, the workout screens save sets, and TRACK saves body weight.
@@ -10,9 +10,9 @@ Builds on: `1.1.png` and the "1.1 Notes" in `Claude.md`
 
 ---
 
-## What changed from 1.1
+## What changed from 1.0
 
-| # | 1.1 | 0.1 | Why |
+| # | 1.0 | 1.1 | Why |
 |---|-----|-----|-----|
 | 1 | TRACK sends daily stats to storage | TRACK only **reads**. A Daily Summary update runs every time food, a set or a weight is saved | If the user never opens TRACK, no stats would be saved for that day |
 | 2 | TARGETS sends "the plan for the day" to storage | TARGETS saves **Plan Rules**. The app calculates **Today's Plan** from those rules and the date | TARGETS only runs when it's opened, so it can't send a plan for every day |
@@ -68,7 +68,7 @@ Builds on: `1.1.png` and the "1.1 Notes" in `Claude.md`
 **Daily Summary update**
 - Runs whenever a food, a finished workout or a weight is saved
 - Recalculates that day's row in Daily Summaries
-- Used by Home and TRACK; this is the "compact form" from 1.1
+- Used by Home and TRACK; this is the "compact form" from 1.0
 
 ---
 

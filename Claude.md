@@ -28,9 +28,9 @@ In the project repo, there are Going to be Genic Layouts of how each Screen shou
 I Still need to make Layouts for the ACTIVE WORKOUT TRACKING screen,  the MAKE WORKOUT screen, and I need to Add a Personal Records section for the TRACK Screen... But the idea is now noted for the layouts. 
 
 APP Schemas
-Loacations: CC-FitTracker/Images/Schamas/<version>
+Locations: CC-FitTracker/schema/ (CC_Schema<version>.png + CC_Notes<version>.md). 1.0 = first sketch, 1.1 = current
 
-1.1 Notes
+1.0 Notes
 -Home SCREEN: needs to Talk to all other Screens to Access them. Setting not included yet. The Home Button on the top right of every Screen serves the purpose of navigating back to the homescreen reguardless of where you are in the app. 
 -EAT SCREEN: Inferface for user to Access nutrition Database For Tracking Food, Creating New Custom Foods, and Tracking Daily Calories. 
     Connections

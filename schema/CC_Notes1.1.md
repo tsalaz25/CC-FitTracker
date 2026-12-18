@@ -74,13 +74,13 @@ Builds on: `CC_Schema1.0.png` and the "1.0 Notes" in `Claude.md`
 
 ## OPEN DECISIONS (Tomas to decide)
 
-1. **Skipped days on a cycle split.** On Push-Pull-Legs-Rest, if Monday is skipped, is Tuesday Pull (follows the calendar) or still Push (follows completed workouts)? This also decides which macro targets EAT shows that day.
-2. **Doing a different workout.** If "Start Other Workout" is used, do the cycle and that day's macros follow the planned workout or the one actually done?
+1. ✅ **DECIDED 2026-12-17: follows the calendar** (`domain/todaysPlan.ts`). **Skipped days on a cycle split.** On Push-Pull-Legs-Rest, if Monday is skipped, is Tuesday Pull (follows the calendar) or still Push (follows completed workouts)? This also decides which macro targets EAT shows that day.
+2. ✅ **DECIDED 2026-12-17: follows the plan**; a different workout doesn't move the cycle or the day's macros (follows from 1). **Doing a different workout.** If "Start Other Workout" is used, do the cycle and that day's macros follow the planned workout or the one actually done?
 3. **Where body weight is logged.** TRACK is used in this schema. A quick-log button on the Home card is another option.
 4. **Cardio / Hyrox / interval.** Which fields does each type need (distance, pace, rounds, heart rate)? Settle this before designing ACTIVE WORKOUT.
 5. **Local only vs cloud sync.** The account and website need sync. Decide before building storage.
 6. **Which food and exercise APIs to use.** This decides what the server forwards and whether vitamins and minerals are available.
-7. **What counts as "today".** If food is logged after midnight, does it count for the day before? Also decide how time zones are handled.
+7. ✅ **DECIDED 2026-12-17: 4 a.m. cutoff on the phone's local clock** (`domain/dates.ts`). **What counts as "today".** If food is logged after midnight, does it count for the day before? Also decide how time zones are handled.
 
 ---
 

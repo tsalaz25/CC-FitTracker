@@ -8,3 +8,17 @@
  *
  * Schema: schema/CC_Schema1.1.png + CC_Notes1.1.md
  */
+
+import { Stack } from "expo-router";
+import { StatusBar } from "expo-status-bar";
+import { colors } from "../src/theme/tokens.ts";
+
+// shortcut: no database, migrations or theme store yet; add them here when db/client.ts is built.
+export default function RootLayout() {
+  return (
+    <>
+      <StatusBar style="light" />
+      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.background } }} />
+    </>
+  );
+}

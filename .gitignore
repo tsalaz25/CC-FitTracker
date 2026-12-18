@@ -5,3 +5,16 @@
 graphify-out/cache/
 graphify-out/.graphify_python
 graphify-out/.graphify_root
+
+# dependencies and build output
+node_modules/
+.expo/
+dist/
+expo-env.d.ts
+*.tsbuildinfo
+/mobile/ios
+/mobile/android
+
+# secrets: never commit (Expo env files, Cloudflare local secrets)
+.env*
+.dev.vars

@@ -8,3 +8,7 @@
  *
  * Schema: schema/CC_Schema1.1.png + CC_Notes1.1.md
  */
+
+import { ScreenStub } from "../../src/components/ScreenStub.tsx";
+
+export default () => <ScreenStub title="TRAIN" />;
